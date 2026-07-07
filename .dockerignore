@@ -1,0 +1,7 @@
+node_modules
+npm-debug.log
+.DS_Store
+data
+
+# Ignore Dockerfiles when building the server image
+Dockerfile*
